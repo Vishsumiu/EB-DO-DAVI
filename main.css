@@ -1,0 +1,45 @@
+body{
+    color: rgb(255, 255, 255);
+    background-color: gray;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav p{
+    color: black;
+}
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 16px;
+}
+
+a{
+    color: white;
+    text-decoration: none;
+}
+
+img{
+    width: 510px;
+    height: 200px;
+    border-radius: 10%;
+    border: 5px solid black;
+}
+
+.centro{
+   text-align: center;
+}
+
+h1{
+    color: green;
+}
+
+.container{
+    padding: 0px 50px;
+}
+
+nav a:hover{
+    color: green;
+}

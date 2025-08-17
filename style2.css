@@ -1,0 +1,19 @@
+.bt{
+    padding: 50px 100px;
+    width: 50px;
+    background-color: rgb(102, 109, 207);
+    color: white;
+    border: 5px solid rgb(65, 60, 60);
+    border-radius: 10%;
+    user-select: none;
+    cursor: pointer;
+    transition: background 1s;
+}
+
+.bt:hover{
+    background: rgb(29, 10, 199);
+}
+
+body{
+    background-color: rgb(73, 69, 69);
+}
